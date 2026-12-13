@@ -1,0 +1,2575 @@
+name: Logic  # Put the name of diagram here
+description: Example diagram # Put a short description of the diagram here
+components:
+    3V3:
+        description: 3V3  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: 3V3
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    A Button:
+        description: B_BTN  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(SW5-A)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    B:
+        description: BLUE  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(LED1-A_BLUE)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    B Button:
+        description: A_BTN  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(SW4-A)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    BAT:
+        description: SRP  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Battery Gauge/BAT
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    BZ1:
+        description: Buzzer  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(BZ1-+)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C1:
+        description: 1u  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Power Switch/IN
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C10:
+        description: 22p  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C10--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C11:
+        description: 22p  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C11--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C12:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: 3V3
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C13:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: 3V3
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C14:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C15:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C15-+)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C16:
+        description: 4u7  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C15-+)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C17:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C15-+)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C18:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C19:
+        description: 4u7  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C15-+)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C2:
+        description: 4u7  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Battery Gauge/VSYS
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C20:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C20-+)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C21:
+        description: 1n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C21-+)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C21--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C22:
+        description: 220p  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C22--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C23:
+        description: 220p  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C23-+)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C24:
+        description: set  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C24-+)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C22--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C25:
+        description: set  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C24-+)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C26:
+        description: set  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C26-+)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C27:
+        description: set  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C23-+)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C26-+)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C28:
+        description: 1u  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: 3V3
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C29:
+        description: 1u  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C29-+)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C3:
+        description: 4u7  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C30:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C29-+)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C31:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C29-+)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C32:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C33:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C34:
+        description: 1u  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C35:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C36:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C37:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C38:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C39:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C4:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C4--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C40:
+        description: 15p  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C40--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C41:
+        description: 15p  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C41--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C42:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C42-+)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C43:
+        description: 470n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C43--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C44:
+        description: 1u  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: /Battery Gauge/BAT
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C45:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Buck-Boost/EN
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C5:
+        description: 47u  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: 3V3
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C6:
+        description: 22u  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C7:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: 3V3
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C8:
+        description: 10u  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Power Switch/IN
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    C9:
+        description: 100n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C15-+)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    CHG:
+        description: CHG  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /CHG
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    D1:
+        description: BAT54CW  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C4--)
+                description: ''
+                groups: []
+            '2':
+                name: /SL_Read
+                description: ''
+                groups: []
+            '3':
+                name: Net-(D1-Pad3)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    D2:
+        description: set  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C21--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    D3:
+        description: set  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: /Power Switch/IN
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    D4:
+        description: set  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: /D-
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    D5:
+        description: set  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: /D+
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    D6:
+        description: '824520600'  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: /Battery Gauge/BAT
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    F1:
+        description: 1A5 Hold  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Power Switch/IN
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    FB1:
+        description: 100R  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /USB/VBUS_USB
+                description: ''
+                groups: []
+            '2':
+                name: /Power Switch/IN
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    FB2:
+        description: 100-600R/100MHz  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(U1-GPIO23)
+                description: ''
+                groups: []
+            '2':
+                name: /SDA
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    FB3:
+        description: 600R  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(U1-GPIO22)
+                description: ''
+                groups: []
+            '2':
+                name: /SCL
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    G:
+        description: GREEN  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(LED1-A_GREEN)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    GPIO12:
+        description: GPIO12  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(U1-GPIO12)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    H5:
+        description: MountingHole_Pad  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    H6:
+        description: MountingHole_Pad  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    H7:
+        description: MountingHole_Pad  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    H8:
+        description: MountingHole_Pad  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    IC1:
+        description: TPS63020DSJR  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+            '3':
+                name: Net-(IC1-FB)
+                description: ''
+                groups: []
+            '4':
+                name: 3V3
+                description: ''
+                groups: []
+            '5':
+                name: 3V3
+                description: ''
+                groups: []
+            '6':
+                name: Net-(IC1-L2_1)
+                description: ''
+                groups: []
+            '7':
+                name: Net-(IC1-L2_1)
+                description: ''
+                groups: []
+            '8':
+                name: Net-(IC1-L1_1)
+                description: ''
+                groups: []
+            '9':
+                name: Net-(IC1-L1_1)
+                description: ''
+                groups: []
+            '10':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+            '11':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+            '12':
+                name: /Buck-Boost/EN
+                description: ''
+                groups: []
+            '13':
+                name: GND
+                description: ''
+                groups: []
+            '14':
+                name: unconnected-(IC1-PG-Pad14)
+                description: ''
+                groups: []
+            '15':
+                name: GND
+                description: ''
+                groups: []
+            '16':
+                name: GND
+                description: ''
+                groups: []
+            '17':
+                name: GND
+                description: ''
+                groups: []
+            '18':
+                name: GND
+                description: ''
+                groups: []
+            '19':
+                name: GND
+                description: ''
+                groups: []
+            '20':
+                name: GND
+                description: ''
+                groups: []
+            '21':
+                name: GND
+                description: ''
+                groups: []
+            '22':
+                name: GND
+                description: ''
+                groups: []
+            '23':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    IC2:
+        description: BQ24075TRGTT  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(IC2-TS)
+                description: ''
+                groups: []
+            '2':
+                name: /Battery Gauge/VSYS
+                description: ''
+                groups: []
+            '3':
+                name: /Battery Gauge/VSYS
+                description: ''
+                groups: []
+            '4':
+                name: GND
+                description: ''
+                groups: []
+            '5':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+            '6':
+                name: GND
+                description: ''
+                groups: []
+            '7':
+                name: /PGOOD
+                description: ''
+                groups: []
+            '8':
+                name: GND
+                description: ''
+                groups: []
+            '9':
+                name: /CHG
+                description: ''
+                groups: []
+            '10':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+            '11':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+            '12':
+                name: Net-(IC2-ILIM)
+                description: ''
+                groups: []
+            '13':
+                name: /Power Switch/IN
+                description: ''
+                groups: []
+            '14':
+                name: Net-(IC2-TMR)
+                description: ''
+                groups: []
+            '15':
+                name: GND
+                description: ''
+                groups: []
+            '16':
+                name: Net-(IC2-ISET)
+                description: ''
+                groups: []
+            '17':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    IC3:
+        description: PN5321A3HN_C106,55  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: unconnected-(IC3-LOADMOD-Pad2)
+                description: ''
+                groups: []
+            '3':
+                name: GND
+                description: ''
+                groups: []
+            '4':
+                name: /RFID/TX1
+                description: ''
+                groups: []
+            '5':
+                name: Net-(C15-+)
+                description: ''
+                groups: []
+            '6':
+                name: /RFID/TX2
+                description: ''
+                groups: []
+            '7':
+                name: GND
+                description: ''
+                groups: []
+            '8':
+                name: Net-(C15-+)
+                description: ''
+                groups: []
+            '9':
+                name: Net-(C20-+)
+                description: ''
+                groups: []
+            '10':
+                name: Net-(C21--)
+                description: ''
+                groups: []
+            '11':
+                name: GND
+                description: ''
+                groups: []
+            '12':
+                name: unconnected-(IC3-AUX1-Pad12)
+                description: ''
+                groups: []
+            '13':
+                name: unconnected-(IC3-AUX2-Pad13)
+                description: ''
+                groups: []
+            '14':
+                name: Net-(C10--)
+                description: ''
+                groups: []
+            '15':
+                name: Net-(C11--)
+                description: ''
+                groups: []
+            '16':
+                name: GND
+                description: ''
+                groups: []
+            '17':
+                name: 3V3
+                description: ''
+                groups: []
+            '18':
+                name: GND
+                description: ''
+                groups: []
+            '19':
+                name: unconnected-(IC3-P35-Pad19)
+                description: ''
+                groups: []
+            '20':
+                name: unconnected-(IC3-N.C._1-Pad20)
+                description: ''
+                groups: []
+            '21':
+                name: unconnected-(IC3-N.C._2-Pad21)
+                description: ''
+                groups: []
+            '22':
+                name: unconnected-(IC3-N.C._3-Pad22)
+                description: ''
+                groups: []
+            '23':
+                name: 3V3
+                description: ''
+                groups: []
+            '24':
+                name: unconnected-(IC3-P30_{slash}UART_RX-Pad24)
+                description: ''
+                groups: []
+            '25':
+                name: unconnected-(IC3-P70_IRQ-Pad25)
+                description: ''
+                groups: []
+            '26':
+                name: unconnected-(IC3-RSTOUT_N-Pad26)
+                description: ''
+                groups: []
+            '27':
+                name: /NSS
+                description: ''
+                groups: []
+            '28':
+                name: /MOSI
+                description: ''
+                groups: []
+            '29':
+                name: /MISO
+                description: ''
+                groups: []
+            '30':
+                name: /SCK
+                description: ''
+                groups: []
+            '31':
+                name: unconnected-(IC3-P31_{slash}_UART_TX-Pad31)
+                description: ''
+                groups: []
+            '32':
+                name: unconnected-(IC3-P32_INT0-Pad32)
+                description: ''
+                groups: []
+            '33':
+                name: unconnected-(IC3-P33_INT1-Pad33)
+                description: ''
+                groups: []
+            '34':
+                name: unconnected-(IC3-P34_{slash}_SIC_CLK-Pad34)
+                description: ''
+                groups: []
+            '35':
+                name: unconnected-(IC3-SIGOUT-Pad35)
+                description: ''
+                groups: []
+            '36':
+                name: unconnected-(IC3-SIGIN-Pad36)
+                description: ''
+                groups: []
+            '37':
+                name: unconnected-(IC3-SVDD-Pad37)
+                description: ''
+                groups: []
+            '38':
+                name: Net-(IC3-RSTPD_N)
+                description: ''
+                groups: []
+            '39':
+                name: Net-(C15-+)
+                description: ''
+                groups: []
+            '40':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+            '41':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    IC4:
+        description: W25Q32JVSNIQ  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /CS
+                description: ''
+                groups: []
+            '2':
+                name: /IO1
+                description: ''
+                groups: []
+            '3':
+                name: /IO2
+                description: ''
+                groups: []
+            '4':
+                name: GND
+                description: ''
+                groups: []
+            '5':
+                name: /IO0
+                description: ''
+                groups: []
+            '6':
+                name: /SPI_CLK
+                description: ''
+                groups: []
+            '7':
+                name: /IO3
+                description: ''
+                groups: []
+            '8':
+                name: 3V3
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    J1:
+        description: JST SH Con  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(R30-+)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+            '3':
+                name: Net-(R31-+)
+                description: ''
+                groups: []
+            MP1:
+                name: GND
+                description: ''
+                groups: []
+            MP2:
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    J2:
+        description: Conn_01x03_Pin  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(J2-Pin_1)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+            '3':
+                name: Net-(J2-Pin_3)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    J3:
+        description: Display Connector  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: 3V3
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+            '3':
+                name: /SCL
+                description: ''
+                groups: []
+            '4':
+                name: /SDA
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    J4:
+        description: UJ20-C-H-G-MSMT-4B-P16-TR  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            A1:
+                name: GND
+                description: ''
+                groups: []
+            A4:
+                name: /USB/VBUS_USB
+                description: ''
+                groups: []
+            A5:
+                name: /USB/CC1
+                description: ''
+                groups: []
+            A6:
+                name: /D+
+                description: ''
+                groups: []
+            A7:
+                name: /D-
+                description: ''
+                groups: []
+            A8:
+                name: unconnected-(J4-SBU1-PadA8)
+                description: ''
+                groups: []
+            B1:
+                name: GND
+                description: ''
+                groups: []
+            B4:
+                name: /USB/VBUS_USB
+                description: ''
+                groups: []
+            B5:
+                name: /USB/CC2
+                description: ''
+                groups: []
+            B6:
+                name: /D+
+                description: ''
+                groups: []
+            B7:
+                name: /D-
+                description: ''
+                groups: []
+            B8:
+                name: unconnected-(J4-SBU2-PadB8)
+                description: ''
+                groups: []
+            MH1:
+                name: GND
+                description: ''
+                groups: []
+            MH2:
+                name: GND
+                description: ''
+                groups: []
+            MH3:
+                name: GND
+                description: ''
+                groups: []
+            MH4:
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    J5:
+        description: Battery Conenctor  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: unconnected-(J5-Pin_1-Pad1)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+            '3':
+                name: /Battery Gauge/BAT
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    L1:
+        description: 1u  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(IC1-L1_1)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(IC1-L2_1)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    L2:
+        description: 560n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /RFID/TX1
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C22--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    L3:
+        description: 560n  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /RFID/TX2
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C23-+)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    LED:
+        description: RGB LED  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+            '3':
+                name: GND
+                description: ''
+                groups: []
+            '4':
+                name: Net-(LED1-A_BLUE)
+                description: ''
+                groups: []
+            '5':
+                name: Net-(LED1-A_RED)
+                description: ''
+                groups: []
+            '6':
+                name: Net-(LED1-A_GREEN)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    PGIO13:
+        description: GPIO13  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(U1-GPIO13)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    PGOOD:
+        description: PGOOD  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /PGOOD
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    Q1:
+        description: BSS84AK,215  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C4--)
+                description: ''
+                groups: []
+            '2':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+            '3':
+                name: /Buck-Boost/EN
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    Q3:
+        description: NX7002AKVL  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Turn_Off
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+            '3':
+                name: Net-(C4--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R:
+        description: RED  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(LED1-A_RED)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R1:
+        description: 46k4  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(IC2-TMR)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R10:
+        description: 10k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /CS
+                description: ''
+                groups: []
+            '2':
+                name: 3V3
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R11:
+        description: 100k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C4--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R12:
+        description: 1M  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Turn_Off
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R13:
+        description: 137k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(IC1-FB)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R14:
+        description: 768k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: 3V3
+                description: ''
+                groups: []
+            '2':
+                name: Net-(IC1-FB)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R15:
+        description: 5k1  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /USB/CC1
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R16:
+        description: 5k1  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: /USB/CC2
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R17:
+        description: 1k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C40--)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(R17--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R18:
+        description: 10k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C42-+)
+                description: ''
+                groups: []
+            '2':
+                name: 3V3
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R19:
+        description: 10k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(IC3-RSTPD_N)
+                description: ''
+                groups: []
+            '2':
+                name: 3V3
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R2:
+        description: 3k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(IC2-ISET)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R20:
+        description: 1k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C21--)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C20-+)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R21:
+        description: 2k7  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C23-+)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C21-+)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R22:
+        description: set  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(J2-Pin_3)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C24-+)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R23:
+        description: set  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(J2-Pin_1)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C26-+)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R24:
+        description: 100R  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(R24-+)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(LED1-A_GREEN)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R25:
+        description: 270R  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(R25-+)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(LED1-A_RED)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R26:
+        description: 100R  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(R26-+)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(LED1-A_BLUE)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R27:
+        description: R01  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Battery Gauge/BAT
+                description: ''
+                groups: []
+            '2':
+                name: /Battery Gauge/VSYS
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R28:
+        description: 10k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(R28--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R29:
+        description: 10k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: 3V3
+                description: ''
+                groups: []
+            '2':
+                name: /GPOUT
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R3:
+        description: 1k1  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(IC2-ILIM)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R30:
+        description: 100R  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(R30-+)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(R30--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R31:
+        description: 100R  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(R31-+)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(R31--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R4:
+        description: 100k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(IC2-TS)
+                description: ''
+                groups: []
+            '2':
+                name: Net-(R4--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R5:
+        description: 11k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(R4--)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R6:
+        description: 23k7  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Power Switch/IN
+                description: ''
+                groups: []
+            '2':
+                name: Net-(R4--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R7:
+        description: 27R  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /D-
+                description: ''
+                groups: []
+            '2':
+                name: Net-(R7--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R8:
+        description: 27R  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(R8-+)
+                description: ''
+                groups: []
+            '2':
+                name: /D+
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    R9:
+        description: 1k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /CS
+                description: ''
+                groups: []
+            '2':
+                name: Net-(R9--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    RSTPD_N:
+        description: RSTPD_N  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(IC3-RSTPD_N)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    RUN:
+        description: RUN  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C42-+)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    SCL:
+        description: SCL  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /SCL
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    SDA:
+        description: SDA  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /SDA
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    SL Read:
+        description: PL_Read  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /SL_Read
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    SL Turn Off:
+        description: Turn_Off  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Turn_Off
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    SW1:
+        description: SW_Push  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(D1-Pad3)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+            '3':
+                name: GND
+                description: ''
+                groups: []
+            '4':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    SW2:
+        description: RUN  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(C42-+)
+                description: ''
+                groups: []
+            '3':
+                name: GND
+                description: ''
+                groups: []
+            '4':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    SW3:
+        description: BOOTSEL  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: Net-(R9--)
+                description: ''
+                groups: []
+            '3':
+                name: GND
+                description: ''
+                groups: []
+            '4':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    SW4:
+        description: A_BTN  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+            '3':
+                name: Net-(SW4-A)
+                description: ''
+                groups: []
+            '4':
+                name: Net-(SW4-A)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    SW5:
+        description: B_BTN  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: GND
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+            '3':
+                name: Net-(SW5-A)
+                description: ''
+                groups: []
+            '4':
+                name: Net-(SW5-A)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    TH1:
+        description: 10k  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(R4--)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    U1:
+        description: RP2040  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '':
+                name: ''
+                description: ''
+                groups: []
+            '1':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+            '2':
+                name: /MISO
+                description: ''
+                groups: []
+            '3':
+                name: /NSS
+                description: ''
+                groups: []
+            '4':
+                name: /SCK
+                description: ''
+                groups: []
+            '5':
+                name: /MOSI
+                description: ''
+                groups: []
+            '6':
+                name: unconnected-(U1-GPIO4-Pad6)
+                description: ''
+                groups: []
+            '7':
+                name: unconnected-(U1-GPIO5-Pad7)
+                description: ''
+                groups: []
+            '8':
+                name: Net-(BZ1-+)
+                description: ''
+                groups: []
+            '9':
+                name: unconnected-(U1-GPIO7-Pad9)
+                description: ''
+                groups: []
+            '10':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+            '11':
+                name: unconnected-(U1-GPIO8-Pad11)
+                description: ''
+                groups: []
+            '12':
+                name: unconnected-(U1-GPIO9-Pad12)
+                description: ''
+                groups: []
+            '13':
+                name: Net-(SW5-A)
+                description: ''
+                groups: []
+            '14':
+                name: Net-(SW4-A)
+                description: ''
+                groups: []
+            '15':
+                name: Net-(U1-GPIO12)
+                description: ''
+                groups: []
+            '16':
+                name: Net-(U1-GPIO13)
+                description: ''
+                groups: []
+            '17':
+                name: /CHG
+                description: ''
+                groups: []
+            '18':
+                name: /PGOOD
+                description: ''
+                groups: []
+            '19':
+                name: GND
+                description: ''
+                groups: []
+            '20':
+                name: Net-(C41--)
+                description: ''
+                groups: []
+            '21':
+                name: Net-(R17--)
+                description: ''
+                groups: []
+            '22':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+            '23':
+                name: Net-(C29-+)
+                description: ''
+                groups: []
+            '24':
+                name: Net-(R30--)
+                description: ''
+                groups: []
+            '25':
+                name: Net-(R31--)
+                description: ''
+                groups: []
+            '26':
+                name: Net-(C42-+)
+                description: ''
+                groups: []
+            '27':
+                name: unconnected-(U1-GPIO16-Pad27)
+                description: ''
+                groups: []
+            '28':
+                name: unconnected-(U1-GPIO17-Pad28)
+                description: ''
+                groups: []
+            '29':
+                name: /Turn_Off
+                description: ''
+                groups: []
+            '30':
+                name: /SL_Read
+                description: ''
+                groups: []
+            '31':
+                name: unconnected-(U1-GPIO20-Pad31)
+                description: ''
+                groups: []
+            '32':
+                name: unconnected-(U1-GPIO21-Pad32)
+                description: ''
+                groups: []
+            '33':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+            '34':
+                name: Net-(U1-GPIO22)
+                description: ''
+                groups: []
+            '35':
+                name: Net-(U1-GPIO23)
+                description: ''
+                groups: []
+            '36':
+                name: /GPOUT
+                description: ''
+                groups: []
+            '37':
+                name: Net-(R26-+)
+                description: ''
+                groups: []
+            '38':
+                name: unconnected-(U1-GPIO26{slash}ADC0-Pad38)
+                description: ''
+                groups: []
+            '39':
+                name: Net-(R25-+)
+                description: ''
+                groups: []
+            '40':
+                name: unconnected-(U1-GPIO28{slash}ADC2-Pad40)
+                description: ''
+                groups: []
+            '41':
+                name: Net-(R24-+)
+                description: ''
+                groups: []
+            '42':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+            '43':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+            '44':
+                name: 3V3
+                description: ''
+                groups: []
+            '45':
+                name: Net-(C29-+)
+                description: ''
+                groups: []
+            '46':
+                name: Net-(R7--)
+                description: ''
+                groups: []
+            '47':
+                name: Net-(R8-+)
+                description: ''
+                groups: []
+            '48':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+            '49':
+                name: Net-(C32--)
+                description: ''
+                groups: []
+            '50':
+                name: Net-(C29-+)
+                description: ''
+                groups: []
+            '51':
+                name: /IO3
+                description: ''
+                groups: []
+            '52':
+                name: /SPI_CLK
+                description: ''
+                groups: []
+            '53':
+                name: /IO0
+                description: ''
+                groups: []
+            '54':
+                name: /IO2
+                description: ''
+                groups: []
+            '55':
+                name: /IO1
+                description: ''
+                groups: []
+            '56':
+                name: /CS
+                description: ''
+                groups: []
+            '57':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    U2:
+        description: BQ27441DRZR-G1A  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '':
+                name: ''
+                description: ''
+                groups: []
+            '1':
+                name: /SDA
+                description: ''
+                groups: []
+            '2':
+                name: /SCL
+                description: ''
+                groups: []
+            '3':
+                name: GND
+                description: ''
+                groups: []
+            '4':
+                name: unconnected-(U2-NC-Pad4)
+                description: ''
+                groups: []
+            '5':
+                name: Net-(C43--)
+                description: ''
+                groups: []
+            '6':
+                name: /Battery Gauge/BAT
+                description: ''
+                groups: []
+            '7':
+                name: /Battery Gauge/VSYS
+                description: ''
+                groups: []
+            '8':
+                name: /Battery Gauge/BAT
+                description: ''
+                groups: []
+            '9':
+                name: unconnected-(U2-NC-Pad9)
+                description: ''
+                groups: []
+            '10':
+                name: Net-(R28--)
+                description: ''
+                groups: []
+            '11':
+                name: unconnected-(U2-NC-Pad11)
+                description: ''
+                groups: []
+            '12':
+                name: /GPOUT
+                description: ''
+                groups: []
+            '13':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: true
+    VBUS:
+        description: 5V  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: ''
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    VOUT:
+        description: BQOUT  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Buck-Boost/IN
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    VSYS:
+        description: SRN  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: /Battery Gauge/VSYS
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    Y1:
+        description: 27M12  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C10--)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+            '3':
+                name: Net-(C11--)
+                description: ''
+                groups: []
+            '4':
+                name: GND
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
+    Y2:
+        description: 12M  # Arbitrary comment
+        groups: [] # Specify component groups
+        pins:
+            '1':
+                name: Net-(C40--)
+                description: ''
+                groups: []
+            '2':
+                name: GND
+                description: ''
+                groups: []
+            '3':
+                name: GND
+                description: ''
+                groups: []
+            '4':
+                name: Net-(C41--)
+                description: ''
+                groups: []
+        highlight: false # Make the component active
+        highlightBoth: false
